@@ -27,7 +27,7 @@ Overall place, gender, age category, half time, finish time and year. Runner nam
 
 ## Personal data
 
-The Kaggle dataset includes other data, including finisher full names. The notebook does not scrape finisher full names, and these are removed from the Kaggle dataset as part of the run. 
+The Kaggle source dataset includes finisher full names and other personal data. The notebook removes names and other unnecessary identifying fields when preparing the data for analysis.
 
 ## Licence
 
