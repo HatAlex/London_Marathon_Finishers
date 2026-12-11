@@ -4,21 +4,19 @@ A Python notebook exploring London Marathon finisher data from 2014 to 2026. It 
 
 The notebook cleans and combines the data, then creates charts comparing finish times by year, age category and gender.
 
-<img src="all_finishers.png"
-     alt="Scatter plot of all London Marathon finishers"
-     width="250">
+<table>
+  <tr>
+    <td><img src="outputs/all_finishers.png" width="450" alt="Scatter plot of all London Marathon finishers"></td>
+    <td><img src="outputs/finish_time_proportional_by_year.gif" width="450" alt="Proportional London Marathon finish-time animation"></td>
+  </tr>
+</table>
 
-<img src="finish_time_proportional_by_year.gif"
-     alt="Proportional London Marathon finish-time animation"
-     width="250">
-
-<img src="Time_Band.png"
-     alt="Scatter plot of all London Marathon finishers"
-     width="250">
-
-<img src="finish_times_by_gender_age.png"
-     alt="Proportional London Marathon finish-time animation"
-     width="250">
+<table>
+  <tr>
+    <td><img src="outputs/Time_Band.png" width="450" alt="Finish times colour-coded by finish hour"></td>
+    <td><img src="outputs/finish_times_by_gender_age.png" width="450" alt="Box and Whisker by Men and Women and Age"></td>
+  </tr>
+</table>
 
 ## Data sources
 
