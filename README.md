@@ -4,7 +4,9 @@ A Python notebook exploring London Marathon finisher data from 2014 to 2026. It 
 
 The notebook cleans and combines the data, then creates charts comparing finish times by year, age category and gender.
 
-![Proportional London Marathon finish-time animation](finish_time_proportional_by_year.gif)
+<img src="finish_time_proportional_by_year.gif"
+     alt="Proportional London Marathon finish-time animation"
+     width="500">
 
 ## Data sources
 
