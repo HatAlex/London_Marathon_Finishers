@@ -1,2 +1,34 @@
-# London_Marathon_Finishers
-Using Python to bring together London Marathon finisher data through combining an existing Kaggle dataset, with a website scrape, and analysing the results
+# London Marathon Finishers
+
+A Python notebook exploring London Marathon finisher data from 2014 to 2026. It combines an existing Kaggle dataset for 2014–2022 with results collected from the TCS London Marathon results website for 2023–2026.
+
+The notebook cleans and combines the data, then creates charts comparing finish times by year, age category and gender.
+
+## Data sources
+
+- [London Marathon Results (2014–2022)](https://www.kaggle.com/datasets/kevinegan/london-marathon-results)
+- [TCS London Marathon results](https://results.tcslondonmarathon.com/)
+
+The notebook does not include the data files. KaggleHub downloads the Kaggle dataset when the relevant cells are run. The later results are collected by scraping the TCS results pages.
+
+## Requirements
+
+Python and Jupyter Notebook, plus the packages used in the notebook: `pandas`, `matplotlib`, `requests`, `beautifulsoup4` and `kagglehub`.
+
+## Running the notebook
+
+Open the notebook in Jupyter and run the cells in order. The Kaggle download and chart cells run as part of the analysis.
+
+**The scraping cell makes 227 page requests and may take several hours.** Run it only if you intend to collect those results. If you already have the scraped data, load it from a local file instead.
+
+## Fields collected from the TCS results
+
+Overall place, gender, age category, half time, finish time and year. Runner names and runner numbers are not collected.
+
+## Personal data
+
+The Kaggle dataset includes other data, including finisher full names. The notebook does not scrape finisher full names, and these are removed from the Kaggle dataset as part of the run. 
+
+## Licence
+
+The notebook’s code is available under the MIT License. The source datasets and results website data remain subject to their respective terms and conditions.
