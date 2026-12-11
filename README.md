@@ -6,11 +6,19 @@ The notebook cleans and combines the data, then creates charts comparing finish 
 
 <img src="all_finishers.png"
      alt="Scatter plot of all London Marathon finishers"
-     width="450">
+     width="250">
 
 <img src="finish_time_proportional_by_year.gif"
      alt="Proportional London Marathon finish-time animation"
-     width="450">
+     width="250">
+
+<img src="Time_Band.png"
+     alt="Scatter plot of all London Marathon finishers"
+     width="250">
+
+<img src="finish_times_by_gender_age.png"
+     alt="Proportional London Marathon finish-time animation"
+     width="250">
 
 ## Data sources
 
